@@ -1,0 +1,20 @@
+{
+  "program": "manifoldpredictionv9.aleo",
+  "version": "0.1.0",
+  "description": "Privacy-first prediction market with multi-outcome support, permissionless creation, stablecoin support, fees, disputes, and self-claim",
+  "license": "MIT",
+  "leo": "3.4.0",
+  "dependencies": [
+    {
+      "name": "credits.aleo",
+      "location": "network",
+      "network": "testnet"
+    },
+    {
+      "name": "token_registry.aleo",
+      "location": "network",
+      "network": "testnet"
+    }
+  ],
+  "dev_dependencies": null
+}

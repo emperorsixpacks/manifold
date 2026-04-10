@@ -1,0 +1,17 @@
+governance/.env
+
+# Agent/internal docs (local only)
+CLAUDE.md
+AGENTS.md
+ROADMAP.md
+.claude/
+archive/
+docs/superpowers/
+
+# OS files
+.DS_Store
+
+# Build artifacts
+prediction/.next/
+.aidesigner/*
+!.aidesigner/.gitkeep

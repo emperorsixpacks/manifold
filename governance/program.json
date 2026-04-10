@@ -1,0 +1,9 @@
+{
+  "program": "manifold_gov.aleo",
+  "version": "0.1.0",
+  "description": "BlockSeer governance token skeleton - parameter governance for the prediction market",
+  "license": "MIT",
+  "leo": "3.4.0",
+  "dependencies": null,
+  "dev_dependencies": null
+}
